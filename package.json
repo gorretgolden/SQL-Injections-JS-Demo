@@ -1,0 +1,15 @@
+{
+  "name": "nyondo-sql-demo",
+  "version": "1.0.0",
+  "description": "Nyondo Stock SQL Injection Demo - Refactory Academy Day 2 JS Track",
+  "main": "setup.js",
+  "scripts": {
+    "setup":      "node setup.js",
+    "explore":    "node 01_explore.js",
+    "vulnerable": "node 02_vulnerable.js",
+    "secure":     "node 03_secure.js",
+    "allowlist":  "node 04_allowlist.js",
+    "validation": "node 05_validation.js"
+  },
+  "dependencies": {}
+}
